@@ -20,7 +20,7 @@ def is_uuid(value):
     """Make sure value is a UUID."""
     try:
         UUID(value)
-    except (ValueError, TypeError):
+    except ValueError, TypeError:
         raise ValidationError(
             _("The ID must be an Universally Unique IDentifier (UUID).")
         )
